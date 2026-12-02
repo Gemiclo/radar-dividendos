@@ -24344,5 +24344,103 @@
         "data_com": "30/11/26",
         "data_pagamento": "14/12/26",
         "valor": "3,07"
+    },
+    {
+        "ativo": "INHF11",
+        "tipo": "Dividendo",
+        "data_com": "30/11/2026",
+        "data_pagamento": "14/12/2026",
+        "valor": "0.2"
+    },
+    {
+        "ativo": "VIVT3",
+        "tipo": "JCP",
+        "data_com": "25/03/2026",
+        "data_pagamento": "15/12/2026",
+        "valor": "0.062586"
+    },
+    {
+        "ativo": "GGRC11",
+        "tipo": "Dividendos",
+        "data_com": "01/12/26",
+        "data_pagamento": "08/12/26",
+        "valor": "0,10"
+    },
+    {
+        "ativo": "CXRI11",
+        "tipo": "Dividendos",
+        "data_com": "01/12/26",
+        "data_pagamento": "10/12/26",
+        "valor": "0,65"
+    },
+    {
+        "ativo": "CRFF11",
+        "tipo": "Dividendos",
+        "data_com": "01/12/26",
+        "data_pagamento": "10/12/26",
+        "valor": "0,65"
+    },
+    {
+        "ativo": "ELDO11B",
+        "tipo": "Dividendos",
+        "data_com": "01/12/26",
+        "data_pagamento": "09/12/26",
+        "valor": "0,20"
+    },
+    {
+        "ativo": "RBLG11",
+        "tipo": "Dividendos",
+        "data_com": "01/12/26",
+        "data_pagamento": "08/12/26",
+        "valor": "0,11"
+    },
+    {
+        "ativo": "VIMO11",
+        "tipo": "Amortização",
+        "data_com": "01/12/26",
+        "data_pagamento": "15/12/26",
+        "valor": "0,53"
+    },
+    {
+        "ativo": "RBRR11",
+        "tipo": "Amortização",
+        "data_com": "02/12/26",
+        "data_pagamento": "10/12/26",
+        "valor": "2,20"
+    },
+    {
+        "ativo": "VCJR11",
+        "tipo": "Amortização",
+        "data_com": "02/12/26",
+        "data_pagamento": "10/12/26",
+        "valor": "2,43"
+    },
+    {
+        "ativo": "RPRI11",
+        "tipo": "Amortização",
+        "data_com": "02/12/26",
+        "data_pagamento": "10/12/26",
+        "valor": "4,10"
+    },
+    {
+        "ativo": "EGAF11",
+        "tipo": "Dividendos",
+        "data_com": "02/12/26",
+        "data_pagamento": "09/12/26",
+        "valor": "1,13"
+    },
+    {
+        "ativo": "RTEL16",
+        "tipo": "Amortização",
+        "data_com": "02/12/26",
+        "data_pagamento": "10/12/26",
+        "valor": "0,33"
+    },
+    {
+        "ativo": "RTEL16",
+        "tipo": "Dividendos",
+        "data_com": "02/12/26",
+        "data_pagamento": "10/12/26",
+        "valor": "0,09"
     }
 ]
