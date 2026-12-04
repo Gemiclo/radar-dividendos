@@ -24442,5 +24442,33 @@
         "data_com": "02/12/26",
         "data_pagamento": "10/12/26",
         "valor": "0,09"
+    },
+    {
+        "ativo": "VGRM11",
+        "tipo": "Dividendos",
+        "data_com": "02/12/26",
+        "data_pagamento": "09/12/26",
+        "valor": "1,12"
+    },
+    {
+        "ativo": "BTHI11",
+        "tipo": "Dividendos",
+        "data_com": "03/12/26",
+        "data_pagamento": "14/12/26",
+        "valor": "0,45"
+    },
+    {
+        "ativo": "MCLO11",
+        "tipo": "Dividendos",
+        "data_com": "03/12/26",
+        "data_pagamento": "10/12/26",
+        "valor": "0,07"
+    },
+    {
+        "ativo": "RZLC11",
+        "tipo": "Dividendos",
+        "data_com": "03/12/26",
+        "data_pagamento": "10/12/26",
+        "valor": "10,47"
     }
 ]
