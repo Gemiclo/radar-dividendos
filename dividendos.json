@@ -24470,5 +24470,103 @@
         "data_com": "03/12/26",
         "data_pagamento": "10/12/26",
         "valor": "10,47"
+    },
+    {
+        "ativo": "CPFE3",
+        "tipo": "Dividendo",
+        "data_com": "29/04/2026",
+        "data_pagamento": "10/12/2026",
+        "valor": "0.194401"
+    },
+    {
+        "ativo": "EQTL3",
+        "tipo": "JCP",
+        "data_com": "29/12/2025",
+        "data_pagamento": "11/12/2026",
+        "valor": "0.133293"
+    },
+    {
+        "ativo": "CPFE3",
+        "tipo": "Dividendo",
+        "data_com": "29/04/2026",
+        "data_pagamento": "30/12/2026",
+        "valor": "0.109072"
+    },
+    {
+        "ativo": "FLMA11",
+        "tipo": "Dividendos",
+        "data_com": "04/12/26",
+        "data_pagamento": "14/12/26",
+        "valor": "1,31"
+    },
+    {
+        "ativo": "FISC11",
+        "tipo": "Dividendos",
+        "data_com": "04/12/26",
+        "data_pagamento": "14/12/26",
+        "valor": "0,59"
+    },
+    {
+        "ativo": "FATN11",
+        "tipo": "Dividendos",
+        "data_com": "04/12/26",
+        "data_pagamento": "14/12/26",
+        "valor": "0,80"
+    },
+    {
+        "ativo": "HGIC11",
+        "tipo": "Dividendos",
+        "data_com": "04/12/26",
+        "data_pagamento": "11/12/26",
+        "valor": "0,60"
+    },
+    {
+        "ativo": "BIME11",
+        "tipo": "Dividendos",
+        "data_com": "04/12/26",
+        "data_pagamento": "14/12/26",
+        "valor": "0,06"
+    },
+    {
+        "ativo": "LPLP11",
+        "tipo": "Amortização",
+        "data_com": "04/12/26",
+        "data_pagamento": "15/12/26",
+        "valor": "-"
+    },
+    {
+        "ativo": "LPLP11",
+        "tipo": "Dividendos",
+        "data_com": "04/12/26",
+        "data_pagamento": "15/12/26",
+        "valor": "2,75"
+    },
+    {
+        "ativo": "NCRI11",
+        "tipo": "Dividendos",
+        "data_com": "04/12/26",
+        "data_pagamento": "14/12/26",
+        "valor": "0,17"
+    },
+    {
+        "ativo": "RENV11",
+        "tipo": "Dividendos",
+        "data_com": "04/12/26",
+        "data_pagamento": "14/12/26",
+        "valor": "0,08"
+    },
+    {
+        "ativo": "OXRL11",
+        "tipo": "Dividendos",
+        "data_com": "04/12/26",
+        "data_pagamento": "14/12/26",
+        "valor": "0,87"
+    },
+    {
+        "ativo": "TPOS11",
+        "tipo": "Dividendos",
+        "data_com": "04/12/26",
+        "data_pagamento": "11/12/26",
+        "valor": "1,30"
     }
 ]
