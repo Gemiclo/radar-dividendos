@@ -24568,5 +24568,26 @@
         "data_com": "04/12/26",
         "data_pagamento": "11/12/26",
         "valor": "1,30"
+    },
+    {
+        "ativo": "SUZB3",
+        "tipo": "Dividendo",
+        "data_com": "29/04/2026",
+        "data_pagamento": "16/12/2026",
+        "valor": "0.004552"
+    },
+    {
+        "ativo": "BEES3",
+        "tipo": "JCP",
+        "data_com": "03/11/2026",
+        "data_pagamento": "21/12/2026",
+        "valor": "0.076536"
+    },
+    {
+        "ativo": "BEES4",
+        "tipo": "JCP",
+        "data_com": "03/12/2026",
+        "data_pagamento": "21/12/2026",
+        "valor": "0.076536"
     }
 ]
