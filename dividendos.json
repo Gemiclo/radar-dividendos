@@ -25114,5 +25114,173 @@
         "data_com": "09/11/26",
         "data_pagamento": "17/11/26",
         "valor": "0,18"
+    },
+    {
+        "ativo": "HYPE3",
+        "tipo": "JCP",
+        "data_com": "26/09/2025",
+        "data_pagamento": "15/12/2026",
+        "valor": "0.2925"
+    },
+    {
+        "ativo": "HYPE3",
+        "tipo": "JCP",
+        "data_com": "27/03/2025",
+        "data_pagamento": "15/12/2026",
+        "valor": "0.2925"
+    },
+    {
+        "ativo": "HYPE3",
+        "tipo": "JCP",
+        "data_com": "26/06/2025",
+        "data_pagamento": "15/12/2026",
+        "valor": "0.2925"
+    },
+    {
+        "ativo": "HYPE3",
+        "tipo": "JCP",
+        "data_com": "26/12/2025",
+        "data_pagamento": "15/12/2026",
+        "valor": "0.2925"
+    },
+    {
+        "ativo": "AFLT3",
+        "tipo": "Dividendo",
+        "data_com": "09/04/2026",
+        "data_pagamento": "22/12/2026",
+        "valor": "0.235436"
+    },
+    {
+        "ativo": "AFLT3",
+        "tipo": "Dividendo",
+        "data_com": "24/07/2026",
+        "data_pagamento": "22/12/2026",
+        "valor": "0.158517"
+    },
+    {
+        "ativo": "AFLT3",
+        "tipo": "JCP",
+        "data_com": "24/06/2026",
+        "data_pagamento": "22/12/2026",
+        "valor": "0.153476"
+    },
+    {
+        "ativo": "CEEB5",
+        "tipo": "JCP",
+        "data_com": "23/09/2026",
+        "data_pagamento": "22/12/2026",
+        "valor": "0.497064"
+    },
+    {
+        "ativo": "CEEB5",
+        "tipo": "JCP",
+        "data_com": "30/12/2025",
+        "data_pagamento": "22/12/2026",
+        "valor": "0.449065"
+    },
+    {
+        "ativo": "CEEB5",
+        "tipo": "JCP",
+        "data_com": "10/03/2026",
+        "data_pagamento": "22/12/2026",
+        "valor": "0.499738"
+    },
+    {
+        "ativo": "CEEB5",
+        "tipo": "JCP",
+        "data_com": "24/06/2026",
+        "data_pagamento": "22/12/2026",
+        "valor": "0.496476"
+    },
+    {
+        "ativo": "EKTR3",
+        "tipo": "JCP",
+        "data_com": "23/09/2026",
+        "data_pagamento": "22/12/2026",
+        "valor": "0.125925"
+    },
+    {
+        "ativo": "EKTR4",
+        "tipo": "JCP",
+        "data_com": "23/09/2026",
+        "data_pagamento": "22/12/2026",
+        "valor": "0.138517"
+    },
+    {
+        "ativo": "ROMI3",
+        "tipo": "JCP",
+        "data_com": "30/12/2025",
+        "data_pagamento": "22/12/2026",
+        "valor": "0.18"
+    },
+    {
+        "ativo": "VGIR11",
+        "tipo": "Dividendos",
+        "data_com": "10/12/26",
+        "data_pagamento": "17/12/26",
+        "valor": "0,10"
+    },
+    {
+        "ativo": "VGIP11",
+        "tipo": "Dividendos",
+        "data_com": "10/12/26",
+        "data_pagamento": "17/12/26",
+        "valor": "1,00"
+    },
+    {
+        "ativo": "MCCI11",
+        "tipo": "Dividendos",
+        "data_com": "10/12/26",
+        "data_pagamento": "17/12/26",
+        "valor": "1,00"
+    },
+    {
+        "ativo": "DOVL11B",
+        "tipo": "Dividendos",
+        "data_com": "10/12/26",
+        "data_pagamento": "21/12/26",
+        "valor": "6,17"
+    },
+    {
+        "ativo": "SHDP11B",
+        "tipo": "Dividendos",
+        "data_com": "10/12/26",
+        "data_pagamento": "18/12/26",
+        "valor": "6,66"
+    },
+    {
+        "ativo": "VGIA11",
+        "tipo": "Dividendos",
+        "data_com": "10/12/26",
+        "data_pagamento": "17/12/26",
+        "valor": "0,13"
+    },
+    {
+        "ativo": "CPTR11",
+        "tipo": "Dividendos",
+        "data_com": "10/12/26",
+        "data_pagamento": "17/12/26",
+        "valor": "0,10"
+    },
+    {
+        "ativo": "TELM11",
+        "tipo": "Dividendos",
+        "data_com": "10/12/26",
+        "data_pagamento": "17/12/26",
+        "valor": "0,09"
+    },
+    {
+        "ativo": "MAGM11",
+        "tipo": "Dividendos",
+        "data_com": "10/12/26",
+        "data_pagamento": "17/12/26",
+        "valor": "0,12"
+    },
+    {
+        "ativo": "RTEL15",
+        "tipo": "Dividendos",
+        "data_com": "10/12/26",
+        "data_pagamento": "18/12/26",
+        "valor": "2,00"
     }
 ]
