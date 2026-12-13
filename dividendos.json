@@ -25429,5 +25429,82 @@
         "data_com": "17/12/26",
         "data_pagamento": "18/12/26",
         "valor": "0,09"
+    },
+    {
+        "ativo": "GEPA3",
+        "tipo": "Dividendo",
+        "data_com": "30/04/2026",
+        "data_pagamento": "18/12/2026",
+        "valor": "0.240853"
+    },
+    {
+        "ativo": "GEPA4",
+        "tipo": "Dividendo",
+        "data_com": "30/04/2026",
+        "data_pagamento": "18/12/2026",
+        "valor": "0.240853"
+    },
+    {
+        "ativo": "COCE3",
+        "tipo": "Dividendo",
+        "data_com": "29/04/2026",
+        "data_pagamento": "21/12/2026",
+        "valor": "0.239189"
+    },
+    {
+        "ativo": "COCE5",
+        "tipo": "Dividendo",
+        "data_com": "29/04/2026",
+        "data_pagamento": "21/12/2026",
+        "valor": "1.483266"
+    },
+    {
+        "ativo": "COCE6",
+        "tipo": "Dividendo",
+        "data_com": "29/04/2026",
+        "data_pagamento": "21/12/2026",
+        "valor": "2.47211"
+    },
+    {
+        "ativo": "ABEV3",
+        "tipo": "Dividendo",
+        "data_com": "17/12/2026",
+        "data_pagamento": "30/12/2026",
+        "valor": "0.1881"
+    },
+    {
+        "ativo": "ABEV3",
+        "tipo": "JCP",
+        "data_com": "17/12/2026",
+        "data_pagamento": "30/12/2026",
+        "valor": "0.227"
+    },
+    {
+        "ativo": "ABEV3",
+        "tipo": "JCP",
+        "data_com": "21/09/2026",
+        "data_pagamento": "30/12/2026",
+        "valor": "0.0713"
+    },
+    {
+        "ativo": "ABEV3",
+        "tipo": "JCP",
+        "data_com": "22/06/2026",
+        "data_pagamento": "30/12/2026",
+        "valor": "0.0449"
+    },
+    {
+        "ativo": "BMOB3",
+        "tipo": "JCP",
+        "data_com": "16/12/2026",
+        "data_pagamento": "30/12/2026",
+        "valor": "0.287674"
+    },
+    {
+        "ativo": "TOTS3",
+        "tipo": "JCP",
+        "data_com": "16/12/2026",
+        "data_pagamento": "30/12/2026",
+        "valor": "0.16"
     }
 ]
