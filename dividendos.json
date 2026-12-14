@@ -25506,5 +25506,12 @@
         "data_com": "16/12/2026",
         "data_pagamento": "30/12/2026",
         "valor": "0.16"
+    },
+    {
+        "ativo": "CPFE3",
+        "tipo": "Dividendo",
+        "data_com": "29/04/2026",
+        "data_pagamento": "22/12/2026",
+        "valor": "0.109072"
     }
 ]
