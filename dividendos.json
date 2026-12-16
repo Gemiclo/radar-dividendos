@@ -25716,5 +25716,96 @@
         "data_com": "15/12/26",
         "data_pagamento": "28/12/26",
         "valor": "0,10"
+    },
+    {
+        "ativo": "MULT3",
+        "tipo": "JCP",
+        "data_com": "29/12/2025",
+        "data_pagamento": "22/12/2026",
+        "valor": "0.306542"
+    },
+    {
+        "ativo": "CPUR11",
+        "tipo": "Dividendos",
+        "data_com": "14/12/26",
+        "data_pagamento": "21/12/26",
+        "valor": "0,06"
+    },
+    {
+        "ativo": "BTLG11",
+        "tipo": "Dividendos",
+        "data_com": "15/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,81"
+    },
+    {
+        "ativo": "BVAR11",
+        "tipo": "Amortização",
+        "data_com": "15/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,88"
+    },
+    {
+        "ativo": "BVAR11",
+        "tipo": "Dividendos",
+        "data_com": "15/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "8,50"
+    },
+    {
+        "ativo": "SNAG11",
+        "tipo": "Dividendos",
+        "data_com": "15/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,12"
+    },
+    {
+        "ativo": "KOPA11",
+        "tipo": "Dividendos",
+        "data_com": "15/12/26",
+        "data_pagamento": "22/12/26",
+        "valor": "1,00"
+    },
+    {
+        "ativo": "KOPA11",
+        "tipo": "Amortização",
+        "data_com": "15/12/26",
+        "data_pagamento": "22/12/26",
+        "valor": "1,00"
+    },
+    {
+        "ativo": "CPOF11",
+        "tipo": "Dividendos",
+        "data_com": "15/12/26",
+        "data_pagamento": "22/12/26",
+        "valor": "1,20"
+    },
+    {
+        "ativo": "ALZC11",
+        "tipo": "Dividendos",
+        "data_com": "15/12/26",
+        "data_pagamento": "22/12/26",
+        "valor": "0,10"
+    },
+    {
+        "ativo": "BETW11",
+        "tipo": "Dividendos",
+        "data_com": "15/12/26",
+        "data_pagamento": "22/12/26",
+        "valor": "1,15"
+    },
+    {
+        "ativo": "CYLD11",
+        "tipo": "Dividendos",
+        "data_com": "15/12/26",
+        "data_pagamento": "22/12/26",
+        "valor": "8,88"
+    },
+    {
+        "ativo": "MCRE11",
+        "tipo": "Dividendos",
+        "data_com": "15/12/26",
+        "data_pagamento": "22/12/26",
+        "valor": "0,10"
     }
 ]
