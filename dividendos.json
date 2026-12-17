@@ -25807,5 +25807,110 @@
         "data_com": "15/12/26",
         "data_pagamento": "22/12/26",
         "valor": "0,10"
+    },
+    {
+        "ativo": "PASS3",
+        "tipo": "Dividendo",
+        "data_com": "17/11/2026",
+        "data_pagamento": "28/12/2026",
+        "valor": "0.695833"
+    },
+    {
+        "ativo": "RDOR3",
+        "tipo": "JCP",
+        "data_com": "17/12/2026",
+        "data_pagamento": "30/12/2026",
+        "valor": "0.184572"
+    },
+    {
+        "ativo": "YDUQ3",
+        "tipo": "Dividendo",
+        "data_com": "17/12/2026",
+        "data_pagamento": "30/12/2026",
+        "valor": "0.746115"
+    },
+    {
+        "ativo": "HBCR11",
+        "tipo": "Dividendos",
+        "data_com": "14/12/26",
+        "data_pagamento": "21/12/26",
+        "valor": "0,65"
+    },
+    {
+        "ativo": "CPSH11",
+        "tipo": "Dividendos",
+        "data_com": "14/12/26",
+        "data_pagamento": "21/12/26",
+        "valor": "0,11"
+    },
+    {
+        "ativo": "SNID11",
+        "tipo": "Dividendos",
+        "data_com": "15/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,11"
+    },
+    {
+        "ativo": "XPIN11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,36"
+    },
+    {
+        "ativo": "ALZR11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,09"
+    },
+    {
+        "ativo": "XPML11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,80"
+    },
+    {
+        "ativo": "FCFL11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,95"
+    },
+    {
+        "ativo": "VVCR11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,09"
+    },
+    {
+        "ativo": "BPML11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,92"
+    },
+    {
+        "ativo": "BROF11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "1,05"
+    },
+    {
+        "ativo": "VVRI11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,05"
+    },
+    {
+        "ativo": "FTCA11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,08"
     }
 ]
