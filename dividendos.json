@@ -25912,5 +25912,12 @@
         "data_com": "16/12/26",
         "data_pagamento": "23/12/26",
         "valor": "0,08"
+    },
+    {
+        "ativo": "BTAL11",
+        "tipo": "Dividendos",
+        "data_com": "17/12/26",
+        "data_pagamento": "28/12/26",
+        "valor": "1,00"
     }
 ]
