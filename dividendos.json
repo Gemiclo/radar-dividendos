@@ -25919,5 +25919,124 @@
         "data_com": "17/12/26",
         "data_pagamento": "28/12/26",
         "valor": "1,00"
+    },
+    {
+        "ativo": "ARML3",
+        "tipo": "Dividendo",
+        "data_com": "08/01/2026",
+        "data_pagamento": "28/12/2026",
+        "valor": "0.183628"
+    },
+    {
+        "ativo": "PFRM3",
+        "tipo": "Dividendo",
+        "data_com": "21/12/2026",
+        "data_pagamento": "30/12/2026",
+        "valor": "0.570913"
+    },
+    {
+        "ativo": "SNFZ11",
+        "tipo": "Dividendos",
+        "data_com": "15/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,10"
+    },
+    {
+        "ativo": "EQIR11",
+        "tipo": "Dividendos",
+        "data_com": "17/12/26",
+        "data_pagamento": "28/12/26",
+        "valor": "0,10"
+    },
+    {
+        "ativo": "CVPR11",
+        "tipo": "Dividendos",
+        "data_com": "17/12/26",
+        "data_pagamento": "28/12/26",
+        "valor": "0,80"
+    },
+    {
+        "ativo": "ERCR11",
+        "tipo": "Amortização",
+        "data_com": "17/12/26",
+        "data_pagamento": "28/12/26",
+        "valor": "79,12"
+    },
+    {
+        "ativo": "EXES11",
+        "tipo": "Dividendos",
+        "data_com": "17/12/26",
+        "data_pagamento": "28/12/26",
+        "valor": "0,13"
+    },
+    {
+        "ativo": "LRDI11",
+        "tipo": "Dividendos",
+        "data_com": "17/12/26",
+        "data_pagamento": "28/12/26",
+        "valor": "3,13"
+    },
+    {
+        "ativo": "MMPD11",
+        "tipo": "Dividendos",
+        "data_com": "17/12/26",
+        "data_pagamento": "28/12/26",
+        "valor": "0,65"
+    },
+    {
+        "ativo": "TJKB11",
+        "tipo": "Dividendos",
+        "data_com": "17/12/26",
+        "data_pagamento": "28/12/26",
+        "valor": "2,90"
+    },
+    {
+        "ativo": "ICNE11",
+        "tipo": "Amortização",
+        "data_com": "17/12/26",
+        "data_pagamento": "28/12/26",
+        "valor": "4,64"
+    },
+    {
+        "ativo": "ICNE11",
+        "tipo": "Dividendos",
+        "data_com": "17/12/26",
+        "data_pagamento": "28/12/26",
+        "valor": "7,72"
+    },
+    {
+        "ativo": "BTRU11",
+        "tipo": "Dividendos",
+        "data_com": "17/12/26",
+        "data_pagamento": "28/12/26",
+        "valor": "0,85"
+    },
+    {
+        "ativo": "TVOI11",
+        "tipo": "Dividendos",
+        "data_com": "17/12/26",
+        "data_pagamento": "28/12/26",
+        "valor": "0,68"
+    },
+    {
+        "ativo": "TVMO11",
+        "tipo": "Dividendos",
+        "data_com": "17/12/26",
+        "data_pagamento": "28/12/26",
+        "valor": "0,71"
+    },
+    {
+        "ativo": "VIML11",
+        "tipo": "Dividendos",
+        "data_com": "17/12/26",
+        "data_pagamento": "28/12/26",
+        "valor": "0,27"
+    },
+    {
+        "ativo": "SMRE11",
+        "tipo": "Dividendos",
+        "data_com": "30/12/26",
+        "data_pagamento": "10/01/27",
+        "valor": "1,00"
     }
 ]
