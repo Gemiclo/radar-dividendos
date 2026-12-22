@@ -26045,5 +26045,75 @@
         "data_com": "21/12/26",
         "data_pagamento": "30/12/26",
         "valor": "1,00"
+    },
+    {
+        "ativo": "SAUD3",
+        "tipo": "Dividendo",
+        "data_com": "18/12/2025",
+        "data_pagamento": "17/12/2026",
+        "valor": "0.192628"
+    },
+    {
+        "ativo": "SAUD3",
+        "tipo": "JCP",
+        "data_com": "18/12/2025",
+        "data_pagamento": "17/12/2026",
+        "valor": "0.050916"
+    },
+    {
+        "ativo": "BGRT39",
+        "tipo": "Dividendo",
+        "data_com": "14/12/2026",
+        "data_pagamento": "28/12/2026",
+        "valor": "0.175981"
+    },
+    {
+        "ativo": "BIJR39",
+        "tipo": "Dividendo",
+        "data_com": "14/12/2026",
+        "data_pagamento": "28/12/2026",
+        "valor": "0.125752"
+    },
+    {
+        "ativo": "ESUU11",
+        "tipo": "Amortização",
+        "data_com": "18/12/26",
+        "data_pagamento": "29/12/26",
+        "valor": "64,94"
+    },
+    {
+        "ativo": "ESUD11",
+        "tipo": "Amortização",
+        "data_com": "18/12/26",
+        "data_pagamento": "29/12/26",
+        "valor": "30,97"
+    },
+    {
+        "ativo": "ESUT11",
+        "tipo": "Amortização",
+        "data_com": "18/12/26",
+        "data_pagamento": "29/12/26",
+        "valor": "19,20"
+    },
+    {
+        "ativo": "EDGA11",
+        "tipo": "Dividendos",
+        "data_com": "21/12/26",
+        "data_pagamento": "30/12/26",
+        "valor": "0,06"
+    },
+    {
+        "ativo": "BTSI11",
+        "tipo": "Dividendos",
+        "data_com": "21/12/26",
+        "data_pagamento": "30/12/26",
+        "valor": "4,45"
+    },
+    {
+        "ativo": "GZIT11",
+        "tipo": "Dividendos",
+        "data_com": "21/12/26",
+        "data_pagamento": "30/12/26",
+        "valor": "0,42"
     }
 ]
