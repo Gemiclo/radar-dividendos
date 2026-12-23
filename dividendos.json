@@ -26115,5 +26115,26 @@
         "data_com": "21/12/26",
         "data_pagamento": "30/12/26",
         "valor": "0,42"
+    },
+    {
+        "ativo": "ENDD11",
+        "tipo": "Amortização",
+        "data_com": "21/12/26",
+        "data_pagamento": "30/12/26",
+        "valor": "0,17"
+    },
+    {
+        "ativo": "ENDD11",
+        "tipo": "Dividendos",
+        "data_com": "21/12/26",
+        "data_pagamento": "30/12/26",
+        "valor": "5,37"
+    },
+    {
+        "ativo": "PPEI11",
+        "tipo": "Dividendos",
+        "data_com": "21/12/26",
+        "data_pagamento": "30/12/26",
+        "valor": "2,40"
     }
 ]
