@@ -26143,5 +26143,19 @@
         "data_com": "30/11/26",
         "data_pagamento": "14/12/26",
         "valor": "1,00"
+    },
+    {
+        "ativo": "BEES3",
+        "tipo": "JCP",
+        "data_com": "03/12/2026",
+        "data_pagamento": "21/12/2026",
+        "valor": "0.076536"
+    },
+    {
+        "ativo": "WIZC3",
+        "tipo": "JCP",
+        "data_com": "22/12/2026",
+        "data_pagamento": "30/12/2026",
+        "valor": "1.054922"
     }
 ]
