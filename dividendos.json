@@ -26157,5 +26157,12 @@
         "data_com": "22/12/2026",
         "data_pagamento": "30/12/2026",
         "valor": "1.054922"
+    },
+    {
+        "ativo": "LMAI11",
+        "tipo": "Dividendos",
+        "data_com": "30/12/26",
+        "data_pagamento": "08/01/27",
+        "valor": "0,31"
     }
 ]
