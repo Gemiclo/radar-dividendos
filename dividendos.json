@@ -26703,5 +26703,376 @@
         "data_com": "30/12/26",
         "data_pagamento": "11/01/27",
         "valor": "0,75"
+    },
+    {
+        "ativo": "BBDC3",
+        "tipo": "JCP",
+        "data_com": "01/12/2026",
+        "data_pagamento": "04/01/2027",
+        "valor": "0.01725"
+    },
+    {
+        "ativo": "BBDC4",
+        "tipo": "JCP",
+        "data_com": "01/12/2026",
+        "data_pagamento": "04/01/2027",
+        "valor": "0.018975"
+    },
+    {
+        "ativo": "BEES3",
+        "tipo": "JCP",
+        "data_com": "01/12/2026",
+        "data_pagamento": "04/01/2027",
+        "valor": "0.028777"
+    },
+    {
+        "ativo": "BEES4",
+        "tipo": "JCP",
+        "data_com": "01/12/2026",
+        "data_pagamento": "04/01/2027",
+        "valor": "0.028777"
+    },
+    {
+        "ativo": "ITSA3",
+        "tipo": "JCP",
+        "data_com": "30/11/2026",
+        "data_pagamento": "04/01/2027",
+        "valor": "0.024242"
+    },
+    {
+        "ativo": "ITSA4",
+        "tipo": "JCP",
+        "data_com": "30/11/2026",
+        "data_pagamento": "04/01/2027",
+        "valor": "0.024242"
+    },
+    {
+        "ativo": "ITUB3",
+        "tipo": "JCP",
+        "data_com": "30/11/2026",
+        "data_pagamento": "04/01/2027",
+        "valor": "0.018182"
+    },
+    {
+        "ativo": "ITUB4",
+        "tipo": "JCP",
+        "data_com": "30/11/2026",
+        "data_pagamento": "04/01/2027",
+        "valor": "0.018182"
+    },
+    {
+        "ativo": "ALOS3",
+        "tipo": "Dividendo",
+        "data_com": "18/12/2026",
+        "data_pagamento": "05/01/2027",
+        "valor": "0.291923"
+    },
+    {
+        "ativo": "ALUP11",
+        "tipo": "Dividendo",
+        "data_com": "12/11/2026",
+        "data_pagamento": "05/01/2027",
+        "valor": "0.21"
+    },
+    {
+        "ativo": "ALUP3",
+        "tipo": "Dividendo",
+        "data_com": "12/11/2026",
+        "data_pagamento": "05/01/2027",
+        "valor": "0.07"
+    },
+    {
+        "ativo": "ALUP4",
+        "tipo": "Dividendo",
+        "data_com": "12/11/2026",
+        "data_pagamento": "05/01/2027",
+        "valor": "0.07"
+    },
+    {
+        "ativo": "POMO3",
+        "tipo": "Dividendo",
+        "data_com": "22/12/2026",
+        "data_pagamento": "06/01/2027",
+        "valor": "0.08"
+    },
+    {
+        "ativo": "POMO4",
+        "tipo": "Dividendo",
+        "data_com": "22/12/2026",
+        "data_pagamento": "06/01/2027",
+        "valor": "0.08"
+    },
+    {
+        "ativo": "BIYF39",
+        "tipo": "Dividendo",
+        "data_com": "14/12/2026",
+        "data_pagamento": "07/01/2027",
+        "valor": "0.071681"
+    },
+    {
+        "ativo": "BRSR3",
+        "tipo": "JCP",
+        "data_com": "29/12/2026",
+        "data_pagamento": "11/01/2027",
+        "valor": "0.268965"
+    },
+    {
+        "ativo": "BRSR5",
+        "tipo": "JCP",
+        "data_com": "29/12/2026",
+        "data_pagamento": "11/01/2027",
+        "valor": "0.268965"
+    },
+    {
+        "ativo": "BRSR6",
+        "tipo": "JCP",
+        "data_com": "29/12/2026",
+        "data_pagamento": "11/01/2027",
+        "valor": "0.268965"
+    },
+    {
+        "ativo": "FESA3",
+        "tipo": "JCP",
+        "data_com": "28/12/2026",
+        "data_pagamento": "11/01/2027",
+        "valor": "0.044882"
+    },
+    {
+        "ativo": "FESA4",
+        "tipo": "JCP",
+        "data_com": "28/12/2026",
+        "data_pagamento": "11/01/2027",
+        "valor": "0.049371"
+    },
+    {
+        "ativo": "DIRR3",
+        "tipo": "Dividendo",
+        "data_com": "28/12/2026",
+        "data_pagamento": "12/01/2027",
+        "valor": "0.5"
+    },
+    {
+        "ativo": "EGIE3",
+        "tipo": "JCP",
+        "data_com": "17/12/2026",
+        "data_pagamento": "12/01/2027",
+        "valor": "0.072368"
+    },
+    {
+        "ativo": "LREN3",
+        "tipo": "JCP",
+        "data_com": "22/12/2026",
+        "data_pagamento": "12/01/2027",
+        "valor": "0.248519"
+    },
+    {
+        "ativo": "SUZB3",
+        "tipo": "JCP",
+        "data_com": "11/12/2026",
+        "data_pagamento": "12/01/2027",
+        "valor": "0.894083"
+    },
+    {
+        "ativo": "B3SA3",
+        "tipo": "JCP",
+        "data_com": "30/12/2026",
+        "data_pagamento": "13/01/2027",
+        "valor": "0.100781"
+    },
+    {
+        "ativo": "B3SA3",
+        "tipo": "JCP",
+        "data_com": "30/12/2026",
+        "data_pagamento": "13/01/2027",
+        "valor": "0.085664"
+    },
+    {
+        "ativo": "BMEB3",
+        "tipo": "JCP",
+        "data_com": "22/12/2026",
+        "data_pagamento": "13/01/2027",
+        "valor": "1.3076"
+    },
+    {
+        "ativo": "BMEB4",
+        "tipo": "JCP",
+        "data_com": "22/12/2026",
+        "data_pagamento": "13/01/2027",
+        "valor": "1.438359"
+    },
+    {
+        "ativo": "CXSE3",
+        "tipo": "Dividendo",
+        "data_com": "04/01/2027",
+        "data_pagamento": "13/01/2027",
+        "valor": "0.36"
+    },
+    {
+        "ativo": "CURY3",
+        "tipo": "Dividendo",
+        "data_com": "30/12/2026",
+        "data_pagamento": "14/01/2027",
+        "valor": "0.392241"
+    },
+    {
+        "ativo": "PPAR3",
+        "tipo": "JCP",
+        "data_com": "21/12/2026",
+        "data_pagamento": "14/01/2027",
+        "valor": "2.832721"
+    },
+    {
+        "ativo": "SMFT3",
+        "tipo": "JCP",
+        "data_com": "01/12/2026",
+        "data_pagamento": "14/01/2027",
+        "valor": "0.890397"
+    },
+    {
+        "ativo": "SHUL3",
+        "tipo": "JCP",
+        "data_com": "24/09/2026",
+        "data_pagamento": "15/01/2027",
+        "valor": "0.072956"
+    },
+    {
+        "ativo": "SHUL4",
+        "tipo": "JCP",
+        "data_com": "24/09/2026",
+        "data_pagamento": "15/01/2027",
+        "valor": "0.080251"
+    },
+    {
+        "ativo": "BMGB4",
+        "tipo": "JCP",
+        "data_com": "30/12/2026",
+        "data_pagamento": "18/01/2027",
+        "valor": "0.3"
+    },
+    {
+        "ativo": "PINE3",
+        "tipo": "JCP",
+        "data_com": "07/01/2027",
+        "data_pagamento": "19/01/2027",
+        "valor": "0.140518"
+    },
+    {
+        "ativo": "PINE4",
+        "tipo": "JCP",
+        "data_com": "07/01/2027",
+        "data_pagamento": "19/01/2027",
+        "valor": "0.140518"
+    },
+    {
+        "ativo": "PRIO3",
+        "tipo": "Dividendo",
+        "data_com": "30/12/2026",
+        "data_pagamento": "21/01/2027",
+        "valor": "1.45575"
+    },
+    {
+        "ativo": "CSUD3",
+        "tipo": "JCP",
+        "data_com": "04/01/2027",
+        "data_pagamento": "22/01/2027",
+        "valor": "0.411086"
+    },
+    {
+        "ativo": "DEXP3",
+        "tipo": "Dividendo",
+        "data_com": "13/11/2026",
+        "data_pagamento": "22/01/2027",
+        "valor": "0.167077"
+    },
+    {
+        "ativo": "DEXP4",
+        "tipo": "Dividendo",
+        "data_com": "13/11/2026",
+        "data_pagamento": "22/01/2027",
+        "valor": "0.167811"
+    },
+    {
+        "ativo": "TIMS3",
+        "tipo": "JCP",
+        "data_com": "21/12/2026",
+        "data_pagamento": "22/01/2027",
+        "valor": "0.183019"
+    },
+    {
+        "ativo": "TIMS3",
+        "tipo": "JCP",
+        "data_com": "22/09/2026",
+        "data_pagamento": "22/01/2027",
+        "valor": "0.21668"
+    },
+    {
+        "ativo": "FRAS3",
+        "tipo": "JCP",
+        "data_com": "17/12/2026",
+        "data_pagamento": "25/01/2027",
+        "valor": "0.27494"
+    },
+    {
+        "ativo": "MOTV3",
+        "tipo": "JCP",
+        "data_com": "21/12/2026",
+        "data_pagamento": "26/01/2027",
+        "valor": "0.138895"
+    },
+    {
+        "ativo": "TAEE11",
+        "tipo": "Dividendo",
+        "data_com": "16/11/2026",
+        "data_pagamento": "27/01/2027",
+        "valor": "1.056108"
+    },
+    {
+        "ativo": "TAEE3",
+        "tipo": "Dividendo",
+        "data_com": "16/11/2026",
+        "data_pagamento": "27/01/2027",
+        "valor": "0.352036"
+    },
+    {
+        "ativo": "TAEE4",
+        "tipo": "Dividendo",
+        "data_com": "16/11/2026",
+        "data_pagamento": "27/01/2027",
+        "valor": "0.352036"
+    },
+    {
+        "ativo": "JSLG3",
+        "tipo": "JCP",
+        "data_com": "23/12/2026",
+        "data_pagamento": "29/01/2027",
+        "valor": "0.363291"
+    },
+    {
+        "ativo": "MDIA3",
+        "tipo": "Dividendo",
+        "data_com": "21/01/2027",
+        "data_pagamento": "29/01/2027",
+        "valor": "0.03"
+    },
+    {
+        "ativo": "PEAB3",
+        "tipo": "Dividendo",
+        "data_com": "21/12/2026",
+        "data_pagamento": "31/01/2027",
+        "valor": "0.788596"
+    },
+    {
+        "ativo": "PEAB4",
+        "tipo": "Dividendo",
+        "data_com": "21/12/2026",
+        "data_pagamento": "31/01/2027",
+        "valor": "0.867456"
+    },
+    {
+        "ativo": "RECD11",
+        "tipo": "Amortização",
+        "data_com": "05/01/27",
+        "data_pagamento": "18/01/27",
+        "valor": "1,22"
     }
 ]
