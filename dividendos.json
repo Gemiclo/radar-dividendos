@@ -27074,5 +27074,19 @@
         "data_com": "05/01/27",
         "data_pagamento": "18/01/27",
         "valor": "1,22"
+    },
+    {
+        "ativo": "HGRE11",
+        "tipo": "Dividendos",
+        "data_com": "30/12/26",
+        "data_pagamento": "15/01/27",
+        "valor": "1,50"
+    },
+    {
+        "ativo": "PORD11",
+        "tipo": "Dividendos",
+        "data_com": "30/12/26",
+        "data_pagamento": "08/01/27",
+        "valor": "0,09"
     }
 ]
